@@ -1,0 +1,3 @@
+{"t":"2026-07-27T19:16:48.629Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-07-27T19:16:48.647Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
+{"t":"2026-07-27T19:16:53.576Z","event":"public_url_error","where":"boot","shop":"http://localhost:3000"}
